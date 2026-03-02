@@ -6,3 +6,5 @@ const environmentPath = process.env.ENVIRONMENT
 : './env/env.dev';
 
 //Load the environment variables
+dotenv.config({ 
+    path: environmentPath });
